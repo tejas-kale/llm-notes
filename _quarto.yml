@@ -1,0 +1,93 @@
+project:
+  type: website
+
+website:
+  title: "LLM Notes"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - text: Weekly
+        menu:
+          - href: weekly/w01.qmd
+            text: Week 01
+          - href: weekly/w02.qmd
+            text: Week 02
+          - href: weekly/w03.qmd
+            text: Week 03
+          - href: weekly/w04.qmd
+            text: Week 04
+          - href: weekly/w05.qmd
+            text: Week 05
+          - href: weekly/w06.qmd
+            text: Week 06
+          - href: weekly/w07.qmd
+            text: Week 07
+          - href: weekly/w08.qmd
+            text: Week 08
+          - href: weekly/w09.qmd
+            text: Week 09
+          - href: weekly/w10.qmd
+            text: Week 10
+          - href: weekly/w11.qmd
+            text: Week 11
+          - href: weekly/w12.qmd
+            text: Week 12
+          - href: weekly/w13.qmd
+            text: Week 13
+          - href: weekly/w14.qmd
+            text: Week 14
+          - href: weekly/w15.qmd
+            text: Week 15
+          - href: weekly/w16.qmd
+            text: Week 16
+          - href: weekly/w17.qmd
+            text: Week 17
+          - href: weekly/w18.qmd
+            text: Week 18
+          - href: weekly/w19.qmd
+            text: Week 19
+          - href: weekly/w20.qmd
+            text: Week 20
+          - href: weekly/w21.qmd
+            text: Week 21
+          - href: weekly/w22.qmd
+            text: Week 22
+          - href: weekly/w23.qmd
+            text: Week 23
+          - href: weekly/w24.qmd
+            text: Week 24
+          - href: weekly/w25.qmd
+            text: Week 25
+          - href: weekly/w26.qmd
+            text: Week 26
+      - text: Code
+        menu:
+          - href: code/micrograd/
+            text: Micrograd
+          - href: code/makemore/
+            text: Makemore
+          - href: code/gpt/
+            text: GPT
+          - href: code/tokenizer/
+            text: Tokenizer
+          - href: code/gpt2/
+            text: GPT-2
+          - href: code/projects/
+            text: Projects
+      - href: papers/
+        text: Papers
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    css: styles.css
+    toc: true
+    citations-hover: true
+    footnotes-hover: true
+
+bibliography: references.bib

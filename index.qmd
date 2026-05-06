@@ -1,0 +1,25 @@
+---
+title: "LLM Notes"
+---
+
+## Why This Site Exists
+
+This site is a working notebook for learning large language models from first principles: the math, papers, implementation details, and engineering judgement needed to build and evaluate them.
+
+The goal is to keep the learning trail public and reproducible. Each week should leave behind a concise record of what changed in understanding, what code was written, and which questions remain open.
+
+## Reading Order
+
+1. Start with [About](about.qmd) for the target role and scope.
+2. Read the weekly notes in order, beginning with [Week 01](weekly/w01.qmd).
+3. Use the code sections as executable companions to the notes.
+4. Read paper notes as they are referenced from weekly entries.
+
+## Code Tracks
+
+- [Micrograd](code/micrograd/): Karpathy Neural Networks: Zero to Hero, NN1.
+- [Makemore](code/makemore/): NN2 through NN5.
+- [GPT](code/gpt/): NN6.
+- [Tokenizer](code/tokenizer/): NN7.
+- [GPT-2](code/gpt2/): NN8 read-along and small experiments.
+- [Projects](code/projects/): links and notes for Project 1 and Project 2.

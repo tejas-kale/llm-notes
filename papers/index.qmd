@@ -1,0 +1,5 @@
+---
+title: "Papers"
+---
+
+Paper notes live here. Use filenames like `yyyy-author-keyword.qmd`.

@@ -1,0 +1,18 @@
+---
+title: "About"
+---
+
+## Bio
+
+This page is a short professional bio for the person maintaining these notes. Replace this placeholder with current background, strengths, and the kind of LLM work represented by the site.
+
+## Target Role
+
+The target role is an LLM engineer or applied research engineer: someone who can read papers, implement core ideas, run experiments, evaluate behavior, and translate model capabilities into reliable product systems.
+
+## What This Site Should Prove
+
+- Working knowledge of neural network fundamentals.
+- Ability to reproduce and explain important LLM building blocks.
+- Clear written reasoning about papers, tradeoffs, and failures.
+- Practical engineering habits around notebooks, experiments, and deployable artifacts.

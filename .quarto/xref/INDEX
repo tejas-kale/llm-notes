@@ -1,0 +1,107 @@
+{
+  "papers/index.qmd": {
+    "index.html": "a3e75b7c"
+  },
+  "code/makemore/index.qmd": {
+    "index.html": "0018e603"
+  },
+  "code/gpt/index.qmd": {
+    "index.html": "23c0ef3a"
+  },
+  "code/tokenizer/index.qmd": {
+    "index.html": "faca3b09"
+  },
+  "code/projects/index.qmd": {
+    "index.html": "a0b82579"
+  },
+  "code/micrograd/index.qmd": {
+    "index.html": "3d1c24f2"
+  },
+  "code/gpt2/index.qmd": {
+    "index.html": "5efa49ba"
+  },
+  "index.qmd": {
+    "index.html": "0824ec50"
+  },
+  "about.qmd": {
+    "about.html": "694ee511"
+  },
+  "weekly/w01.qmd": {
+    "w01.html": "8d655d01"
+  },
+  "weekly/w15.qmd": {
+    "w15.html": "a4ed3d57"
+  },
+  "weekly/w14.qmd": {
+    "w14.html": "79b81881"
+  },
+  "weekly/w16.qmd": {
+    "w16.html": "90ba2695"
+  },
+  "weekly/w02.qmd": {
+    "w02.html": "a89f811f"
+  },
+  "weekly/w03.qmd": {
+    "w03.html": "b1694884"
+  },
+  "weekly/w17.qmd": {
+    "w17.html": "c990c802"
+  },
+  "weekly/w13.qmd": {
+    "w13.html": "4ca6600b"
+  },
+  "weekly/w07.qmd": {
+    "w07.html": "5e35d4e8"
+  },
+  "weekly/w06.qmd": {
+    "w06.html": "dbd895fa"
+  },
+  "weekly/w12.qmd": {
+    "w12.html": "af85f10a"
+  },
+  "weekly/w04.qmd": {
+    "w04.html": "a48f4c62"
+  },
+  "weekly/w10.qmd": {
+    "w10.html": "618f5a4c"
+  },
+  "weekly/w11.qmd": {
+    "w11.html": "fbbe6281"
+  },
+  "weekly/w05.qmd": {
+    "w05.html": "21c83aa4"
+  },
+  "weekly/w08.qmd": {
+    "w08.html": "172ff1f3"
+  },
+  "weekly/w20.qmd": {
+    "w20.html": "19d84cb8"
+  },
+  "weekly/w21.qmd": {
+    "w21.html": "4a14f29a"
+  },
+  "weekly/w09.qmd": {
+    "w09.html": "f6bf3622"
+  },
+  "weekly/w23.qmd": {
+    "w23.html": "69197083"
+  },
+  "weekly/w22.qmd": {
+    "w22.html": "b720e74a"
+  },
+  "weekly/w26.qmd": {
+    "w26.html": "4e71d40f"
+  },
+  "weekly/w25.qmd": {
+    "w25.html": "3985591c"
+  },
+  "weekly/w19.qmd": {
+    "w19.html": "458384b6"
+  },
+  "weekly/w18.qmd": {
+    "w18.html": "43405613"
+  },
+  "weekly/w24.qmd": {
+    "w24.html": "68f40d87"
+  }
+}
